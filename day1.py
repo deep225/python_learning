@@ -1,0 +1,5 @@
+print("Nike Name Gnerator\n")
+print("*" * 50)
+name = input("Enter your name: \n")
+pet_name = input("Enter your pet name: \n")
+print("Your Nike name is: " + name + " " + pet_name)
